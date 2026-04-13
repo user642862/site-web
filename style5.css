@@ -1,0 +1,95 @@
+/* IMPORT POLICE FUTURISTE */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FOND GLOBAL */
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #0f0f2d, #050510);
+    color: #00f7ff;
+    padding: 30px;
+}
+
+/* TITRE */
+h1 {
+    text-align: center;
+    font-size: 3em;
+    margin-bottom: 40px;
+    color: #ff00ff;
+    text-shadow: 
+        0 0 5px #ff00ff,
+        0 0 10px #ff00ff,
+        0 0 20px #ff00ff;
+    animation: neonPulse 2s infinite;
+}
+
+/* NUMERO QUESTION */
+h3 {
+    margin-top: 25px;
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff;
+}
+
+/* TEXTE QUESTION */
+p {
+    margin: 10px 0 15px;
+    color: #ffffff;
+    text-shadow: 0 0 5px #00f7ff;
+}
+
+/* BLOC DETAILS */
+details {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid #00f7ff;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: 
+        0 0 10px rgba(0, 247, 255, 0.4);
+    transition: 0.3s;
+}
+
+/* HOVER DETAILS */
+details:hover {
+    box-shadow: 
+        0 0 15px #00f7ff,
+        0 0 25px rgba(0, 247, 255, 0.6);
+}
+
+/* SUMMARY (bouton voir réponse) */
+summary {
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+    outline: none;
+}
+
+/* TEXTE REPONSE */
+details p {
+    margin-top: 10px;
+    color: #00ff88;
+    font-weight: bold;
+    text-shadow: 
+        0 0 5px #00ff88,
+        0 0 15px #00ff88;
+}
+
+/* ANIMATION NEON */
+@keyframes neonPulse {
+    0% {
+        text-shadow: 0 0 5px #ff00ff;
+    }
+    50% {
+        text-shadow: 0 0 25px #ff00ff;
+    }
+    100% {
+        text-shadow: 0 0 5px #ff00ff;
+    }
+}

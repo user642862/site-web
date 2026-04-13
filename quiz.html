@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Vrai/Faux - Espace</title>
+	<link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+<h1>Quiz Vrai / Faux - Espace</h1>
+
+<form id="quizForm">
+
+<p>1. Mercure est la planète la plus chaude du Système solaire.</p>
+<input type="radio" name="q1" value="false"> Vrai
+<input type="radio" name="q1" value="true"> Faux
+
+<p>2. Saturne est la seule planète à posséder des anneaux.</p>
+<input type="radio" name="q2" value="false"> Vrai
+<input type="radio" name="q2" value="true"> Faux
+
+<p>3. La Terre est la seule planète connue à abriter la vie.</p>
+<input type="radio" name="q3" value="true"> Vrai
+<input type="radio" name="q3" value="false"> Faux
+
+<p>4. Jupiter est la plus grande planète du Système solaire.</p>
+<input type="radio" name="q4" value="true"> Vrai
+<input type="radio" name="q4" value="false"> Faux
+
+<p>5. Une année sur Mars dure plus longtemps qu’une année sur Terre.</p>
+<input type="radio" name="q5" value="true"> Vrai
+<input type="radio" name="q5" value="false"> Faux
+
+<p>6. Le Soleil est une planète.</p>
+<input type="radio" name="q6" value="false"> Vrai
+<input type="radio" name="q6" value="true"> Faux
+
+<p>7. Neptune est la planète la plus éloignée du Soleil.</p>
+<input type="radio" name="q7" value="true"> Vrai
+<input type="radio" name="q7" value="false"> Faux
+
+<p>8. La lumière du Soleil met environ 8 minutes pour atteindre la Terre.</p>
+<input type="radio" name="q8" value="true"> Vrai
+<input type="radio" name="q8" value="false"> Faux
+
+<p>9. La Lune produit sa propre lumière.</p>
+<input type="radio" name="q9" value="false"> Vrai
+<input type="radio" name="q9" value="true"> Faux
+
+<p>10. Vénus tourne sur elle-même dans le sens opposé à celui de la plupart des autres planètes.</p>
+<input type="radio" name="q10" value="true"> Vrai
+<input type="radio" name="q10" value="false"> Faux
+
+<p>11. Pluton est toujours considérée comme une planète.</p>
+<input type="radio" name="q11" value="false"> Vrai
+<input type="radio" name="q11" value="true"> Faux
+
+<p>12. Un trou noir peut aspirer toute la matière de l’Univers.</p>
+<input type="radio" name="q12" value="false"> Vrai
+<input type="radio" name="q12" value="true"> Faux
+
+<p>13. Uranus est inclinée sur le côté, comme si elle roulait sur son orbite.</p>
+<input type="radio" name="q13" value="true"> Vrai
+<input type="radio" name="q13" value="false"> Faux
+
+<p>14. La Voie lactée est la galaxie dans laquelle se trouve le Système solaire.</p>
+<input type="radio" name="q14" value="true"> Vrai
+<input type="radio" name="q14" value="false"> Faux
+
+<p>15. Toutes les étoiles visibles dans le ciel appartiennent à notre galaxie.</p>
+<input type="radio" name="q15" value="true"> Vrai
+<input type="radio" name="q15" value="false"> Faux
+
+<p>16. La gravité est plus forte sur Jupiter que sur la Terre.</p>
+<input type="radio" name="q16" value="true"> Vrai
+<input type="radio" name="q16" value="false"> Faux
+
+<p>17. Les saisons sur Terre sont causées par la variation de la distance entre la Terre et le Soleil.</p>
+<input type="radio" name="q17" value="false"> Vrai
+<input type="radio" name="q17" value="true"> Faux
+
+<p>18. Il existe des planètes en dehors de notre Système solaire.</p>
+<input type="radio" name="q18" value="true"> Vrai
+<input type="radio" name="q18" value="false"> Faux
+
+<p>19. Mars possède deux lunes.</p>
+<input type="radio" name="q19" value="true"> Vrai
+<input type="radio" name="q19" value="false"> Faux
+
+<p>20. Le Soleil finira par exploser en supernova.</p>
+<input type="radio" name="q20" value="false"> Vrai
+<input type="radio" name="q20" value="true"> Faux
+
+<br><br>
+<button type="button" onclick="corriger()">Corriger</button>
+
+</form>
+
+<h2 id="resultat"></h2>
+
+<script>
+function corriger() {
+    let score = 0;
+    let total = 20;
+    let form = document.forms["quizForm"];
+
+    for (let i = 1; i <= total; i++) {
+        let reponses = form["q" + i];
+        for (let j = 0; j < reponses.length; j++) {
+            if (reponses[j].checked && reponses[j].value === "true") {
+                score++;
+            }
+        }
+    }
+
+    document.getElementById("resultat").innerText = "Score : " + score + " / " + total;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+/* IMPORT D'UNE POLICE FUTURISTE */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@300;500;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(circle at top, #0a0a0f, #000000 80%);
+    color: #e0e0ff;
+    padding: 20px;
+}
+
+/* TITRE PRINCIPAL */
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #00f7ff;
+    text-shadow: 
+        0 0 5px #00f7ff,
+        0 0 10px #00f7ff,
+        0 0 20px #00c3ff;
+    margin-bottom: 20px;
+}
+
+/* SOUS-TITRES */
+h2 {
+    color: #ff00c8;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    text-shadow: 
+        0 0 5px #ff00c8,
+        0 0 10px #ff00c8;
+}
+
+/* PARAGRAPHES */
+p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #cfcfff;
+}
+
+/* LISTES */
+ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* LIENS */
+a {
+    color: #00f7ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff00c8;
+    text-shadow: 0 0 8px #ff00c8;
+}
+
+/* LIGNES SEPARATRICES */
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #00f7ff, transparent);
+    margin: 30px 0;
+    box-shadow: 0 0 10px #00f7ff;
+}
+
+/* EFFET "PANNEAU FUTURISTE" */
+body > * {
+    background: rgba(20, 20, 40, 0.4);
+    border: 1px solid rgba(0, 247, 255, 0.2);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    backdrop-filter: blur(8px);
+    box-shadow: 
+        0 0 10px rgba(0, 247, 255, 0.2),
+        inset 0 0 10px rgba(255, 0, 200, 0.1);
+}
+
+/* SCROLLBAR STYLE (cyberpunk) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0f;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00f7ff;
+    box-shadow: 0 0 5px #00f7ff;
+}
+
+/* ANIMATION LEGERE GLOW */
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #00f7ff;
+    }
+    to {
+        text-shadow: 0 0 20px #00f7ff;
+    }
+}
+
+h1 {
+    animation: glow 2s infinite alternate;
+}
